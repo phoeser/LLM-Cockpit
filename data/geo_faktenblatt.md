@@ -27,7 +27,7 @@ werden.
 
 ## Stand der Daten
 
-Dieses Faktenblatt wurde am 30.11.2026 um 10:56 Uhr UTC erzeugt. Die Auswertung stammt vom 2026-11-30.
+Dieses Faktenblatt wurde am 30.11.2026 um 17:53 Uhr UTC erzeugt. Die Auswertung stammt vom 2026-11-30.
 
 Gemessen wird seit 79 Messtagen, von 2026-05-14 bis 2026-11-24. Daraus entstehen 780 Intervall-Beobachtungen ueber 26 Marken.
 
@@ -124,16 +124,16 @@ Stand der Presseauswertung: 2026-11-30.
 
 Erfasst werden je Marke eigene Pressemitteilungen und externe Berichterstattung. Die Gesamtzahlen sind gedeckelt und deshalb nicht als Marktanteil an der Berichterstattung lesbar — aussagekraeftig ist der Vergleich der letzten 30 Tage:
 
-- ERGO: 1 Beitraege in den letzten 30 Tagen, 3 in 90 Tagen. Davon insgesamt 52 eigene Mitteilungen und 28 externe Berichte. Juengster Beitrag 2026-11-16. Haeufigste Themen: Allgemein (53), Gesundheit & Pflege (14), Digitalisierung & KI (7).
-- Allianz: 7 Beitraege in den letzten 30 Tagen, 10 in 90 Tagen. Davon insgesamt 60 eigene Mitteilungen und 22 externe Berichte. Juengster Beitrag 2026-11-30. Haeufigste Themen: Allgemein (59), Finanzen & Vorsorge (6), KFZ & Mobilität (6).
-- AXA: 4 Beitraege in den letzten 30 Tagen, 9 in 90 Tagen. Davon insgesamt 63 eigene Mitteilungen und 94 externe Berichte. Juengster Beitrag 2026-11-20. Haeufigste Themen: Allgemein (93), Digitalisierung & KI (18), Finanzen & Vorsorge (17).
-- HUK-Coburg: 8 Beitraege in den letzten 30 Tagen, 11 in 90 Tagen. Davon insgesamt 65 eigene Mitteilungen und 46 externe Berichte. Juengster Beitrag 2026-11-27. Haeufigste Themen: Allgemein (64), KFZ & Mobilität (26), Unternehmen & Strategie (7).
-- Generali: 3 Beitraege in den letzten 30 Tagen, 15 in 90 Tagen. Davon insgesamt 97 eigene Mitteilungen und 32 externe Berichte. Juengster Beitrag 2026-11-17. Haeufigste Themen: Allgemein (89), Unternehmen & Strategie (9), Finanzen & Vorsorge (9).
-- Signal Iduna: 3 Beitraege in den letzten 30 Tagen, 5 in 90 Tagen. Davon insgesamt 50 eigene Mitteilungen und 38 externe Berichte. Juengster Beitrag 2026-11-30. Haeufigste Themen: Allgemein (48), Gesundheit & Pflege (11), Finanzen & Vorsorge (8).
-- R+V: 9 Beitraege in den letzten 30 Tagen, 33 in 90 Tagen. Davon insgesamt 58 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-11-29. Haeufigste Themen: Allgemein (101), Finanzen & Vorsorge (27), Unternehmen & Strategie (14).
-- DEVK: 5 Beitraege in den letzten 30 Tagen, 5 in 90 Tagen. Davon insgesamt 4 eigene Mitteilungen und 34 externe Berichte. Juengster Beitrag 2026-11-30. Haeufigste Themen: Allgemein (22), Finanzen & Vorsorge (6), KFZ & Mobilität (4).
-- Hannoversche: 1 Beitraege in den letzten 30 Tagen, 2 in 90 Tagen. Davon insgesamt 60 eigene Mitteilungen und 27 externe Berichte. Juengster Beitrag 2026-11-02. Haeufigste Themen: Allgemein (58), Finanzen & Vorsorge (18), Digitalisierung & KI (4).
-- Cosmos Direkt: 2 Beitraege in den letzten 30 Tagen, 5 in 90 Tagen. Davon insgesamt 95 eigene Mitteilungen und 19 externe Berichte. Juengster Beitrag 2026-11-30. Haeufigste Themen: Allgemein (82), Finanzen & Vorsorge (12), KFZ & Mobilität (9).
+- ERGO: 1 Beitraege in den letzten 30 Tagen, 3 in 90 Tagen. Davon insgesamt 52 eigene Mitteilungen und 29 externe Berichte. Juengster Beitrag 2026-11-16. Haeufigste Themen: Allgemein (53), Gesundheit & Pflege (14), Digitalisierung & KI (8).
+- Allianz: 3 Beitraege in den letzten 30 Tagen, 18 in 90 Tagen. Davon insgesamt 64 eigene Mitteilungen und 97 externe Berichte. Juengster Beitrag 2026-11-30. Haeufigste Themen: Allgemein (108), KFZ & Mobilität (14), Digitalisierung & KI (13).
+- AXA: 4 Beitraege in den letzten 30 Tagen, 9 in 90 Tagen. Davon insgesamt 63 eigene Mitteilungen und 97 externe Berichte. Juengster Beitrag 2026-11-20. Haeufigste Themen: Allgemein (96), Digitalisierung & KI (18), Finanzen & Vorsorge (17).
+- HUK-Coburg: 13 Beitraege in den letzten 30 Tagen, 31 in 90 Tagen. Davon insgesamt 67 eigene Mitteilungen und 97 externe Berichte. Juengster Beitrag 2026-11-30. Haeufigste Themen: Allgemein (87), KFZ & Mobilität (44), Digitalisierung & KI (11).
+- Generali: 3 Beitraege in den letzten 30 Tagen, 19 in 90 Tagen. Davon insgesamt 97 eigene Mitteilungen und 78 externe Berichte. Juengster Beitrag 2026-11-17. Haeufigste Themen: Allgemein (120), Finanzen & Vorsorge (20), Unternehmen & Strategie (10).
+- Signal Iduna: 5 Beitraege in den letzten 30 Tagen, 17 in 90 Tagen. Davon insgesamt 99 eigene Mitteilungen und 99 externe Berichte. Juengster Beitrag 2026-11-30. Haeufigste Themen: Allgemein (106), Digitalisierung & KI (21), Produkt & Innovation (20).
+- R+V: 13 Beitraege in den letzten 30 Tagen, 17 in 90 Tagen. Davon insgesamt 98 eigene Mitteilungen und 19 externe Berichte. Juengster Beitrag 2026-11-30. Haeufigste Themen: Allgemein (90), Finanzen & Vorsorge (9), Gesundheit & Pflege (5).
+- DEVK: 10 Beitraege in den letzten 30 Tagen, 24 in 90 Tagen. Davon insgesamt 4 eigene Mitteilungen und 99 externe Berichte. Juengster Beitrag 2026-11-30. Haeufigste Themen: Allgemein (56), Finanzen & Vorsorge (21), Recht & Regulierung (6).
+- Hannoversche: 2 Beitraege in den letzten 30 Tagen, 6 in 90 Tagen. Davon insgesamt 60 eigene Mitteilungen und 61 externe Berichte. Juengster Beitrag 2026-11-26. Haeufigste Themen: Allgemein (74), Finanzen & Vorsorge (27), Digitalisierung & KI (8).
+- Cosmos Direkt: 2 Beitraege in den letzten 30 Tagen, 4 in 90 Tagen. Davon insgesamt 94 eigene Mitteilungen und 40 externe Berichte. Juengster Beitrag 2026-11-30. Haeufigste Themen: Allgemein (94), KFZ & Mobilität (15), Finanzen & Vorsorge (13).
 
 Wichtig zur Einordnung von Presse-Arbeit: Der weit ueberwiegende Teil der erfassten Presse- und News-Ereignisse liegt auf Quellen, die Sprachmodelle gar nicht zitieren. Die Quellen, die tatsaechlich zitiert werden — die eigenen Markenseiten, grosse Ratgeber- und Testportale — werden bisher nicht als Ereignis verfolgt. Das ist die wahrscheinlichste Erklaerung dafuer, warum externe Ereignisse in der Messung so wenig bewegen: nicht weil Presse nicht wirkt, sondern weil die gemessene Presse nicht dort stattfindet, wo die Modelle schoepfen.
 

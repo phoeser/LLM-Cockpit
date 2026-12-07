@@ -27,7 +27,7 @@ werden.
 
 ## Stand der Daten
 
-Dieses Faktenblatt wurde am 07.12.2026 um 07:37 Uhr UTC erzeugt. Die Auswertung stammt vom 2026-12-07.
+Dieses Faktenblatt wurde am 07.12.2026 um 18:12 Uhr UTC erzeugt. Die Auswertung stammt vom 2026-12-07.
 
 Gemessen wird seit 80 Messtagen, von 2026-05-14 bis 2026-12-01. Daraus entstehen 788 Intervall-Beobachtungen ueber 26 Marken.
 
@@ -124,16 +124,16 @@ Stand der Presseauswertung: 2026-12-07.
 
 Erfasst werden je Marke eigene Pressemitteilungen und externe Berichterstattung. Die Gesamtzahlen sind gedeckelt und deshalb nicht als Marktanteil an der Berichterstattung lesbar — aussagekraeftig ist der Vergleich der letzten 30 Tage:
 
-- ERGO: 10 Beitraege in den letzten 30 Tagen, 21 in 90 Tagen. Davon insgesamt 53 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-03. Haeufigste Themen: Allgemein (80), Digitalisierung & KI (22), Gesundheit & Pflege (20).
-- Allianz: 6 Beitraege in den letzten 30 Tagen, 25 in 90 Tagen. Davon insgesamt 90 eigene Mitteilungen und 95 externe Berichte. Juengster Beitrag 2026-12-01. Haeufigste Themen: Allgemein (126), Digitalisierung & KI (15), Finanzen & Vorsorge (14).
-- AXA: 1 Beitraege in den letzten 30 Tagen, 9 in 90 Tagen. Davon insgesamt 98 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-11-20. Haeufigste Themen: Allgemein (119), Finanzen & Vorsorge (25), Gesundheit & Pflege (19).
-- HUK-Coburg: 20 Beitraege in den letzten 30 Tagen, 34 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 97 externe Berichte. Juengster Beitrag 2026-12-03. Haeufigste Themen: Allgemein (105), KFZ & Mobilität (54), Digitalisierung & KI (12).
-- Generali: 4 Beitraege in den letzten 30 Tagen, 22 in 90 Tagen. Davon insgesamt 97 eigene Mitteilungen und 89 externe Berichte. Juengster Beitrag 2026-11-23. Haeufigste Themen: Allgemein (121), Finanzen & Vorsorge (24), Unternehmen & Strategie (13).
-- Signal Iduna: 6 Beitraege in den letzten 30 Tagen, 16 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-03. Haeufigste Themen: Allgemein (102), Digitalisierung & KI (24), Produkt & Innovation (22).
-- R+V: 17 Beitraege in den letzten 30 Tagen, 41 in 90 Tagen. Davon insgesamt 98 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-06. Haeufigste Themen: Allgemein (127), Finanzen & Vorsorge (33), Digitalisierung & KI (17).
-- DEVK: 7 Beitraege in den letzten 30 Tagen, 22 in 90 Tagen. Davon insgesamt 4 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-01. Haeufigste Themen: Allgemein (53), Finanzen & Vorsorge (21), KFZ & Mobilität (7).
-- Hannoversche: 3 Beitraege in den letzten 30 Tagen, 7 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 63 externe Berichte. Juengster Beitrag 2026-12-06. Haeufigste Themen: Allgemein (94), Finanzen & Vorsorge (33), Digitalisierung & KI (10).
-- Cosmos Direkt: 3 Beitraege in den letzten 30 Tagen, 6 in 90 Tagen. Davon insgesamt 95 eigene Mitteilungen und 42 externe Berichte. Juengster Beitrag 2026-12-01. Haeufigste Themen: Allgemein (94), KFZ & Mobilität (19), Finanzen & Vorsorge (14).
+- ERGO: 11 Beitraege in den letzten 30 Tagen, 22 in 90 Tagen. Davon insgesamt 50 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-07. Haeufigste Themen: Allgemein (80), Digitalisierung & KI (21), Gesundheit & Pflege (20).
+- Allianz: 7 Beitraege in den letzten 30 Tagen, 26 in 90 Tagen. Davon insgesamt 89 eigene Mitteilungen und 95 externe Berichte. Juengster Beitrag 2026-12-07. Haeufigste Themen: Allgemein (128), Finanzen & Vorsorge (15), Digitalisierung & KI (15).
+- AXA: 1 Beitraege in den letzten 30 Tagen, 9 in 90 Tagen. Davon insgesamt 98 eigene Mitteilungen und 97 externe Berichte. Juengster Beitrag 2026-11-20. Haeufigste Themen: Allgemein (114), Finanzen & Vorsorge (26), Gesundheit & Pflege (19).
+- HUK-Coburg: 20 Beitraege in den letzten 30 Tagen, 35 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 97 externe Berichte. Juengster Beitrag 2026-12-03. Haeufigste Themen: Allgemein (105), KFZ & Mobilität (53), Digitalisierung & KI (13).
+- Generali: 4 Beitraege in den letzten 30 Tagen, 21 in 90 Tagen. Davon insgesamt 97 eigene Mitteilungen und 90 externe Berichte. Juengster Beitrag 2026-11-23. Haeufigste Themen: Allgemein (123), Finanzen & Vorsorge (24), Unternehmen & Strategie (12).
+- Signal Iduna: 10 Beitraege in den letzten 30 Tagen, 20 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 99 externe Berichte. Juengster Beitrag 2026-12-07. Haeufigste Themen: Allgemein (98), Digitalisierung & KI (24), Produkt & Innovation (21).
+- R+V: 16 Beitraege in den letzten 30 Tagen, 40 in 90 Tagen. Davon insgesamt 98 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-07. Haeufigste Themen: Allgemein (128), Finanzen & Vorsorge (28), Digitalisierung & KI (17).
+- DEVK: 7 Beitraege in den letzten 30 Tagen, 21 in 90 Tagen. Davon insgesamt 4 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-02. Haeufigste Themen: Allgemein (55), Finanzen & Vorsorge (19), Recht & Regulierung (7).
+- Hannoversche: 2 Beitraege in den letzten 30 Tagen, 6 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 62 externe Berichte. Juengster Beitrag 2026-12-06. Haeufigste Themen: Allgemein (93), Finanzen & Vorsorge (33), Digitalisierung & KI (10).
+- Cosmos Direkt: 3 Beitraege in den letzten 30 Tagen, 6 in 90 Tagen. Davon insgesamt 95 eigene Mitteilungen und 41 externe Berichte. Juengster Beitrag 2026-12-01. Haeufigste Themen: Allgemein (96), KFZ & Mobilität (16), Finanzen & Vorsorge (14).
 
 Wichtig zur Einordnung von Presse-Arbeit: Der weit ueberwiegende Teil der erfassten Presse- und News-Ereignisse liegt auf Quellen, die Sprachmodelle gar nicht zitieren. Die Quellen, die tatsaechlich zitiert werden — die eigenen Markenseiten, grosse Ratgeber- und Testportale — werden bisher nicht als Ereignis verfolgt. Das ist die wahrscheinlichste Erklaerung dafuer, warum externe Ereignisse in der Messung so wenig bewegen: nicht weil Presse nicht wirkt, sondern weil die gemessene Presse nicht dort stattfindet, wo die Modelle schoepfen.
 

@@ -27,7 +27,7 @@ werden.
 
 ## Stand der Daten
 
-Dieses Faktenblatt wurde am 12.12.2026 um 21:26 Uhr UTC erzeugt. Die Auswertung stammt vom 2026-12-12.
+Dieses Faktenblatt wurde am 13.12.2026 um 20:34 Uhr UTC erzeugt. Die Auswertung stammt vom 2026-12-13.
 
 Gemessen wird seit 81 Messtagen, von 2026-05-14 bis 2026-12-08. Daraus entstehen 796 Intervall-Beobachtungen ueber 26 Marken.
 
@@ -92,9 +92,9 @@ Zur Guete des Modells insgesamt: Die Vorhersagekraft der Treiber liegt bei R² -
 ## Was es in die Zitate schafft
 
 - ERGO: 51 von 1.183 getrackten Seiten sind in Zitaten aufgetaucht, also 4,31 Prozent. Das ist die eigene Marke.
-- Allianz: 52 von 896 getrackten Seiten sind in Zitaten aufgetaucht, also 5,80 Prozent.
+- Allianz: 53 von 896 getrackten Seiten sind in Zitaten aufgetaucht, also 5,92 Prozent.
 - ADAC: 8 von 647 getrackten Seiten sind in Zitaten aufgetaucht, also 1,24 Prozent.
-- LV 1871: 16 von 537 getrackten Seiten sind in Zitaten aufgetaucht, also 2,98 Prozent.
+- LV 1871: 17 von 537 getrackten Seiten sind in Zitaten aufgetaucht, also 3,17 Prozent.
 - ARAG: 7 von 469 getrackten Seiten sind in Zitaten aufgetaucht, also 1,49 Prozent.
 - HDI: 1 von 288 getrackten Seiten sind in Zitaten aufgetaucht, also 0,35 Prozent.
 - Die Bayerische: 3 von 285 getrackten Seiten sind in Zitaten aufgetaucht, also 1,05 Prozent.
@@ -120,20 +120,20 @@ Zur Wirkung des Preises auf die Sichtbarkeit: Gemeint ist nicht das Ereignis 'Pr
 
 ## Presse, News und Bewertungen
 
-Stand der Presseauswertung: 2026-12-12.
+Stand der Presseauswertung: 2026-12-13.
 
 Erfasst werden je Marke eigene Pressemitteilungen und externe Berichterstattung. Die Gesamtzahlen sind gedeckelt und deshalb nicht als Marktanteil an der Berichterstattung lesbar — aussagekraeftig ist der Vergleich der letzten 30 Tage:
 
-- ERGO: 18 Beitraege in den letzten 30 Tagen, 27 in 90 Tagen. Davon insgesamt 14 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (56), Digitalisierung & KI (24), Finanzen & Vorsorge (14).
-- Allianz: 6 Beitraege in den letzten 30 Tagen, 24 in 90 Tagen. Davon insgesamt 90 eigene Mitteilungen und 95 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (125), Digitalisierung & KI (16), Finanzen & Vorsorge (14).
-- AXA: 4 Beitraege in den letzten 30 Tagen, 14 in 90 Tagen. Davon insgesamt 98 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (130), Finanzen & Vorsorge (23), Gesundheit & Pflege (17).
-- HUK-Coburg: 25 Beitraege in den letzten 30 Tagen, 40 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 98 externe Berichte. Juengster Beitrag 2026-12-12. Haeufigste Themen: Allgemein (103), KFZ & Mobilität (52), Digitalisierung & KI (13).
-- Generali: 6 Beitraege in den letzten 30 Tagen, 22 in 90 Tagen. Davon insgesamt 96 eigene Mitteilungen und 93 externe Berichte. Juengster Beitrag 2026-11-25. Haeufigste Themen: Allgemein (126), Finanzen & Vorsorge (21), Unternehmen & Strategie (11).
-- Signal Iduna: 9 Beitraege in den letzten 30 Tagen, 17 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 98 externe Berichte. Juengster Beitrag 2026-12-09. Haeufigste Themen: Allgemein (102), Digitalisierung & KI (24), Produkt & Innovation (22).
-- R+V: 18 Beitraege in den letzten 30 Tagen, 42 in 90 Tagen. Davon insgesamt 99 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (134), Finanzen & Vorsorge (27), Digitalisierung & KI (13).
-- DEVK: 11 Beitraege in den letzten 30 Tagen, 28 in 90 Tagen. Davon insgesamt 4 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-08. Haeufigste Themen: Allgemein (52), Finanzen & Vorsorge (23), Recht & Regulierung (7).
-- Hannoversche: 1 Beitraege in den letzten 30 Tagen, 4 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 66 externe Berichte. Juengster Beitrag 2026-11-14. Haeufigste Themen: Allgemein (99), Finanzen & Vorsorge (33), Gesundheit & Pflege (9).
-- Cosmos Direkt: 2 Beitraege in den letzten 30 Tagen, 5 in 90 Tagen. Davon insgesamt 98 eigene Mitteilungen und 48 externe Berichte. Juengster Beitrag 2026-12-01. Haeufigste Themen: Allgemein (102), Finanzen & Vorsorge (18), KFZ & Mobilität (17).
+- ERGO: 15 Beitraege in den letzten 30 Tagen, 26 in 90 Tagen. Davon insgesamt 9 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-13. Haeufigste Themen: Allgemein (52), Digitalisierung & KI (24), Finanzen & Vorsorge (13).
+- Allianz: 5 Beitraege in den letzten 30 Tagen, 23 in 90 Tagen. Davon insgesamt 88 eigene Mitteilungen und 95 externe Berichte. Juengster Beitrag 2026-12-07. Haeufigste Themen: Allgemein (123), Digitalisierung & KI (16), Finanzen & Vorsorge (14).
+- AXA: 3 Beitraege in den letzten 30 Tagen, 13 in 90 Tagen. Davon insgesamt 97 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (129), Finanzen & Vorsorge (22), Gesundheit & Pflege (18).
+- HUK-Coburg: 26 Beitraege in den letzten 30 Tagen, 42 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 98 externe Berichte. Juengster Beitrag 2026-12-12. Haeufigste Themen: Allgemein (102), KFZ & Mobilität (51), Digitalisierung & KI (14).
+- Generali: 6 Beitraege in den letzten 30 Tagen, 22 in 90 Tagen. Davon insgesamt 96 eigene Mitteilungen und 90 externe Berichte. Juengster Beitrag 2026-11-25. Haeufigste Themen: Allgemein (125), Finanzen & Vorsorge (19), Digitalisierung & KI (12).
+- Signal Iduna: 9 Beitraege in den letzten 30 Tagen, 18 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 98 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (107), Digitalisierung & KI (23), Gesundheit & Pflege (18).
+- R+V: 19 Beitraege in den letzten 30 Tagen, 45 in 90 Tagen. Davon insgesamt 99 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (135), Finanzen & Vorsorge (27), Unternehmen & Strategie (13).
+- DEVK: 11 Beitraege in den letzten 30 Tagen, 28 in 90 Tagen. Davon insgesamt 4 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-09. Haeufigste Themen: Allgemein (54), Finanzen & Vorsorge (21), Recht & Regulierung (7).
+- Hannoversche: 2 Beitraege in den letzten 30 Tagen, 4 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 60 externe Berichte. Juengster Beitrag 2026-12-12. Haeufigste Themen: Allgemein (96), Finanzen & Vorsorge (30), Gesundheit & Pflege (9).
+- Cosmos Direkt: 3 Beitraege in den letzten 30 Tagen, 7 in 90 Tagen. Davon insgesamt 98 eigene Mitteilungen und 43 externe Berichte. Juengster Beitrag 2026-12-01. Haeufigste Themen: Allgemein (100), Finanzen & Vorsorge (17), KFZ & Mobilität (16).
 
 Wichtig zur Einordnung von Presse-Arbeit: Der weit ueberwiegende Teil der erfassten Presse- und News-Ereignisse liegt auf Quellen, die Sprachmodelle gar nicht zitieren. Die Quellen, die tatsaechlich zitiert werden — die eigenen Markenseiten, grosse Ratgeber- und Testportale — werden bisher nicht als Ereignis verfolgt. Das ist die wahrscheinlichste Erklaerung dafuer, warum externe Ereignisse in der Messung so wenig bewegen: nicht weil Presse nicht wirkt, sondern weil die gemessene Presse nicht dort stattfindet, wo die Modelle schoepfen.
 

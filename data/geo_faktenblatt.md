@@ -27,7 +27,7 @@ werden.
 
 ## Stand der Daten
 
-Dieses Faktenblatt wurde am 13.12.2026 um 20:34 Uhr UTC erzeugt. Die Auswertung stammt vom 2026-12-13.
+Dieses Faktenblatt wurde am 14.12.2026 um 23:45 Uhr UTC erzeugt. Die Auswertung stammt vom 2026-12-14.
 
 Gemessen wird seit 81 Messtagen, von 2026-05-14 bis 2026-12-08. Daraus entstehen 796 Intervall-Beobachtungen ueber 26 Marken.
 
@@ -92,7 +92,7 @@ Zur Guete des Modells insgesamt: Die Vorhersagekraft der Treiber liegt bei R² -
 ## Was es in die Zitate schafft
 
 - ERGO: 51 von 1.183 getrackten Seiten sind in Zitaten aufgetaucht, also 4,31 Prozent. Das ist die eigene Marke.
-- Allianz: 53 von 896 getrackten Seiten sind in Zitaten aufgetaucht, also 5,92 Prozent.
+- Allianz: 52 von 896 getrackten Seiten sind in Zitaten aufgetaucht, also 5,80 Prozent.
 - ADAC: 8 von 647 getrackten Seiten sind in Zitaten aufgetaucht, also 1,24 Prozent.
 - LV 1871: 17 von 537 getrackten Seiten sind in Zitaten aufgetaucht, also 3,17 Prozent.
 - ARAG: 7 von 469 getrackten Seiten sind in Zitaten aufgetaucht, also 1,49 Prozent.
@@ -120,34 +120,34 @@ Zur Wirkung des Preises auf die Sichtbarkeit: Gemeint ist nicht das Ereignis 'Pr
 
 ## Presse, News und Bewertungen
 
-Stand der Presseauswertung: 2026-12-13.
+Stand der Presseauswertung: 2026-12-14.
 
 Erfasst werden je Marke eigene Pressemitteilungen und externe Berichterstattung. Die Gesamtzahlen sind gedeckelt und deshalb nicht als Marktanteil an der Berichterstattung lesbar — aussagekraeftig ist der Vergleich der letzten 30 Tage:
 
-- ERGO: 15 Beitraege in den letzten 30 Tagen, 26 in 90 Tagen. Davon insgesamt 9 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-13. Haeufigste Themen: Allgemein (52), Digitalisierung & KI (24), Finanzen & Vorsorge (13).
-- Allianz: 5 Beitraege in den letzten 30 Tagen, 23 in 90 Tagen. Davon insgesamt 88 eigene Mitteilungen und 95 externe Berichte. Juengster Beitrag 2026-12-07. Haeufigste Themen: Allgemein (123), Digitalisierung & KI (16), Finanzen & Vorsorge (14).
-- AXA: 3 Beitraege in den letzten 30 Tagen, 13 in 90 Tagen. Davon insgesamt 97 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (129), Finanzen & Vorsorge (22), Gesundheit & Pflege (18).
-- HUK-Coburg: 26 Beitraege in den letzten 30 Tagen, 42 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 98 externe Berichte. Juengster Beitrag 2026-12-12. Haeufigste Themen: Allgemein (102), KFZ & Mobilität (51), Digitalisierung & KI (14).
-- Generali: 6 Beitraege in den letzten 30 Tagen, 22 in 90 Tagen. Davon insgesamt 96 eigene Mitteilungen und 90 externe Berichte. Juengster Beitrag 2026-11-25. Haeufigste Themen: Allgemein (125), Finanzen & Vorsorge (19), Digitalisierung & KI (12).
-- Signal Iduna: 9 Beitraege in den letzten 30 Tagen, 18 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 98 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (107), Digitalisierung & KI (23), Gesundheit & Pflege (18).
-- R+V: 19 Beitraege in den letzten 30 Tagen, 45 in 90 Tagen. Davon insgesamt 99 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (135), Finanzen & Vorsorge (27), Unternehmen & Strategie (13).
-- DEVK: 11 Beitraege in den letzten 30 Tagen, 28 in 90 Tagen. Davon insgesamt 4 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-09. Haeufigste Themen: Allgemein (54), Finanzen & Vorsorge (21), Recht & Regulierung (7).
-- Hannoversche: 2 Beitraege in den letzten 30 Tagen, 4 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 60 externe Berichte. Juengster Beitrag 2026-12-12. Haeufigste Themen: Allgemein (96), Finanzen & Vorsorge (30), Gesundheit & Pflege (9).
-- Cosmos Direkt: 3 Beitraege in den letzten 30 Tagen, 7 in 90 Tagen. Davon insgesamt 98 eigene Mitteilungen und 43 externe Berichte. Juengster Beitrag 2026-12-01. Haeufigste Themen: Allgemein (100), Finanzen & Vorsorge (17), KFZ & Mobilität (16).
+- ERGO: 16 Beitraege in den letzten 30 Tagen, 27 in 90 Tagen. Davon insgesamt 6 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-13. Haeufigste Themen: Allgemein (52), Digitalisierung & KI (22), Finanzen & Vorsorge (14).
+- Allianz: 4 Beitraege in den letzten 30 Tagen, 21 in 90 Tagen. Davon insgesamt 89 eigene Mitteilungen und 95 externe Berichte. Juengster Beitrag 2026-12-01. Haeufigste Themen: Allgemein (125), Digitalisierung & KI (18), Finanzen & Vorsorge (14).
+- AXA: 3 Beitraege in den letzten 30 Tagen, 13 in 90 Tagen. Davon insgesamt 98 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-11. Haeufigste Themen: Allgemein (127), Finanzen & Vorsorge (22), Gesundheit & Pflege (17).
+- HUK-Coburg: 26 Beitraege in den letzten 30 Tagen, 42 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 99 externe Berichte. Juengster Beitrag 2026-12-14. Haeufigste Themen: Allgemein (106), KFZ & Mobilität (50), Digitalisierung & KI (15).
+- Generali: 5 Beitraege in den letzten 30 Tagen, 23 in 90 Tagen. Davon insgesamt 97 eigene Mitteilungen und 84 externe Berichte. Juengster Beitrag 2026-11-25. Haeufigste Themen: Allgemein (122), Finanzen & Vorsorge (19), Unternehmen & Strategie (14).
+- Signal Iduna: 10 Beitraege in den letzten 30 Tagen, 18 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 98 externe Berichte. Juengster Beitrag 2026-12-13. Haeufigste Themen: Allgemein (108), Digitalisierung & KI (21), Finanzen & Vorsorge (18).
+- R+V: 21 Beitraege in den letzten 30 Tagen, 45 in 90 Tagen. Davon insgesamt 99 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-14. Haeufigste Themen: Allgemein (134), Finanzen & Vorsorge (27), Digitalisierung & KI (13).
+- DEVK: 12 Beitraege in den letzten 30 Tagen, 28 in 90 Tagen. Davon insgesamt 5 eigene Mitteilungen und 100 externe Berichte. Juengster Beitrag 2026-12-14. Haeufigste Themen: Allgemein (54), Finanzen & Vorsorge (21), Recht & Regulierung (8).
+- Hannoversche: 0 Beitraege in den letzten 30 Tagen, 2 in 90 Tagen. Davon insgesamt 100 eigene Mitteilungen und 55 externe Berichte. Juengster Beitrag 2026-10-07. Haeufigste Themen: Allgemein (91), Finanzen & Vorsorge (30), Gesundheit & Pflege (9).
+- Cosmos Direkt: 2 Beitraege in den letzten 30 Tagen, 6 in 90 Tagen. Davon insgesamt 96 eigene Mitteilungen und 37 externe Berichte. Juengster Beitrag 2026-12-01. Haeufigste Themen: Allgemein (91), Finanzen & Vorsorge (18), KFZ & Mobilität (15).
 
 Wichtig zur Einordnung von Presse-Arbeit: Der weit ueberwiegende Teil der erfassten Presse- und News-Ereignisse liegt auf Quellen, die Sprachmodelle gar nicht zitieren. Die Quellen, die tatsaechlich zitiert werden — die eigenen Markenseiten, grosse Ratgeber- und Testportale — werden bisher nicht als Ereignis verfolgt. Das ist die wahrscheinlichste Erklaerung dafuer, warum externe Ereignisse in der Messung so wenig bewegen: nicht weil Presse nicht wirkt, sondern weil die gemessene Presse nicht dort stattfindet, wo die Modelle schoepfen.
 
 
 Stimmungsbild aus den erfassten Kundenbewertungen, in Prozent der Bewertungen je Marke (positiv / neutral / kritisch):
 
-- ERGO: 65 Prozent positiv, 16 Prozent neutral, 19 Prozent kritisch.
-- Allianz: 75 Prozent positiv, 11 Prozent neutral, 14 Prozent kritisch.
-- AXA: 51 Prozent positiv, 22 Prozent neutral, 27 Prozent kritisch.
+- ERGO: 61 Prozent positiv, 17 Prozent neutral, 21 Prozent kritisch.
+- Allianz: 73 Prozent positiv, 12 Prozent neutral, 15 Prozent kritisch.
+- AXA: 42 Prozent positiv, 26 Prozent neutral, 32 Prozent kritisch.
 - HUK-Coburg: 73 Prozent positiv, 12 Prozent neutral, 15 Prozent kritisch.
 - Generali: 53 Prozent positiv, 21 Prozent neutral, 26 Prozent kritisch.
 - Signal Iduna: 54 Prozent positiv, 21 Prozent neutral, 25 Prozent kritisch.
-- R+V: 53 Prozent positiv, 21 Prozent neutral, 26 Prozent kritisch.
-- DEVK: 72 Prozent positiv, 13 Prozent neutral, 15 Prozent kritisch.
+- R+V: 54 Prozent positiv, 21 Prozent neutral, 25 Prozent kritisch.
+- DEVK: 71 Prozent positiv, 13 Prozent neutral, 16 Prozent kritisch.
 - Hannoversche: 69 Prozent positiv, 14 Prozent neutral, 17 Prozent kritisch.
 - Cosmos Direkt: 62 Prozent positiv, 17 Prozent neutral, 21 Prozent kritisch.
 
